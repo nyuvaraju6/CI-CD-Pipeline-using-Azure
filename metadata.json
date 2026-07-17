@@ -1,0 +1,6 @@
+{
+  "name": "Azure DevOps Spring Boot CI/CD Portal",
+  "description": "An interactive enterprise-grade Azure DevOps CI/CD pipeline portal, generator, and sandbox simulator for a Java Spring Boot Student Management System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
